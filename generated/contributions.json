@@ -1,45 +1,10 @@
 {
   "username": "colinJina",
   "startedAt": "2025-12-21T00:00:00Z",
-  "endedAt": "2026-12-26T23:59:59Z",
-  "fetchedAt": "2026-12-26T06:11:43.134Z",
+  "endedAt": "2026-12-27T23:59:59Z",
+  "fetchedAt": "2026-12-27T05:58:26.051Z",
   "totalContributions": 105,
   "days": [
-    {
-      "date": "2025-12-21",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-    },
-    {
-      "date": "2025-12-22",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-    },
-    {
-      "date": "2025-12-23",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-    },
-    {
-      "date": "2025-12-24",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-    },
-    {
-      "date": "2025-12-25",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-    },
-    {
-      "date": "2025-12-26",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-    },
-    {
-      "date": "2025-12-27",
-      "contributionCount": 0,
-      "contributionLevel": "NONE"
-    },
     {
       "date": "2025-12-28",
       "contributionCount": 0,
@@ -1857,6 +1822,11 @@
     },
     {
       "date": "2026-12-26",
+      "contributionCount": 0,
+      "contributionLevel": "NONE"
+    },
+    {
+      "date": "2026-12-27",
       "contributionCount": 0,
       "contributionLevel": "NONE"
     }
